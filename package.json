@@ -1,0 +1,23 @@
+{
+  "name": "ikatodon-discord-invite",
+  "private": true,
+  "version": "0.1.0",
+  "description": "イカトドンアカウントでのみ通過できる Discord 招待入口 (Cloudflare Workers)",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src test"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260811.1",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^4.1.10",
+    "wrangler": "^4.123.0"
+  }
+}
