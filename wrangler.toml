@@ -1,0 +1,16 @@
+name = "ikatodon-discord-invite"
+main = "src/index.ts"
+compatibility_date = "2026-08-17"
+
+# カスタムドメインの割り当ては Cloudflare ダッシュボードから Worker デプロイ後に行う。
+# (Workers > ikatodon-discord-invite > Settings > Domains & Routes)
+
+# シークレットは `wrangler secret put <NAME>` で登録する (このファイルには書かない):
+#   MASTODON_BASE_URL
+#   MASTODON_CLIENT_ID
+#   MASTODON_CLIENT_SECRET
+#   REDIRECT_URI
+#   DISCORD_BOT_TOKEN
+#   DISCORD_CHANNEL_ID
+#   DISCORD_LOG_WEBHOOK_URL
+#   COOKIE_SIGNING_KEY
